@@ -1,0 +1,12 @@
+/**
+*OOPSBannerApp
+*
+UC1:Print the literal text "OOPS" to the console.
+*
+*@author YourName
+*@version 1.0
+*/
+public static void main(string[] args) {
+  System.out.printIn("OOPS");
+ }
+}
